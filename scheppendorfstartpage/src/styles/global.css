@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+body {
+	/* Subtiler animierter Verlauf mit Overlay-Muster */
+	background: linear-gradient(120deg, #e0e7ef 0%, #f5f7fa 50%, #dbeafe 100%);
+	position: relative;
+}
+
+body::before {
+	content: "";
+	position: fixed;
+	inset: 0;
+	z-index: 0;
+	pointer-events: none;
+	opacity: 0.18;
+	background-image:
+		repeating-linear-gradient(135deg, #3b82f6 0 1px, transparent 1px 40px),
+		repeating-linear-gradient(45deg, #2563eb 0 1px, transparent 1px 40px);
+	background-size: 80px 80px, 120px 120px;
+	animation: bgmove 18s linear infinite;
+}
+
+@keyframes bgmove {
+	0% { background-position: 0 0, 0 0; }
+	100% { background-position: 80px 80px, 120px 120px; }
+}

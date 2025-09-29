@@ -1,0 +1,272 @@
+---
+import "../styles/global.css";
+const title = "MyStartPage";
+---
+
+<html lang="en" class="scroll-smooth">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>{title}</title>
+		<link rel="stylesheet" href="/src/styles/global.css" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+			rel="stylesheet"
+		/>
+	</head>
+	<body class="bg-gradient-to-br from-white via-slate-100 to-blue-50 text-gray-900 font-sans min-h-screen">
+		<!-- Header / Firmenname -->
+			<header class="w-full py-6 px-4 flex justify-between items-center bg-white/60 backdrop-blur-md shadow-lg fixed top-0 left-0 z-10 rounded-b-2xl border-b border-blue-100/60">
+				<div class="flex items-center w-full md:w-auto justify-between gap-3">
+					<div class="flex items-center gap-3">
+						<div class="w-12 h-12 rounded-xl bg-gradient-to-br from-blue-700 via-blue-400 to-blue-900 flex items-center justify-center shadow-lg border border-white/30">
+							<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" id="headerLogo">
+  <defs>
+    <linearGradient id="cityGradient4" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <linearGradient id="cableGradient2" x1="25" y1="30" x2="37" y2="38" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+  <!-- Server building (left, bold) -->
+  <rect x="5" y="13" width="10" height="18" rx="2" fill="url(#cityGradient4)" stroke="#fff" stroke-width="1.5"/>
+  <rect x="8" y="18" width="3" height="3" rx="0.7" fill="#fff" fill-opacity="0.8"/>
+  <rect x="8" y="23" width="3" height="3" rx="0.7" fill="#fff" fill-opacity="0.8"/>
+  <!-- House made of ethernet cable (right, bold, simplified) -->
+  <path d="M25 30 l5-6 l5 6 v5 h-10 v-5 z" stroke="url(#cableGradient2)" stroke-width="2.2" fill="none"/>
+  <rect x="29" y="33" width="2.5" height="2.5" rx="0.7" fill="#3b82f6" fill-opacity="0.8"/>
+  <!-- Stylized IT cloud (top right, flat base, layered puffs) -->
+  <g id="headerLogoCloud">
+    <path d="M23 13c0-2.5 2.5-4.5 5.5-4.5 2.1 0 3.9 1.2 4.7 3.1C36 12 37 13.2 37 14.5c0 1.7-1.5 3-3.5 3H25c-1.7 0-3-1.2-3-2.5 0-1.1.8-2.1 2-2.5z" fill="#fff" fill-opacity="0.95"/>
+    <ellipse cx="28.5" cy="13.5" rx="2.5" ry="1.2" fill="#fff" fill-opacity="0.8"/>
+  </g>
+  <!-- Ground line -->
+  <rect x="5" y="36" width="30" height="1.5" rx="0.75" fill="#fff" fill-opacity="0.7"/>
+</svg>
+								</div>
+								<span class="text-xl sm:text-2xl font-extrabold tracking-tight text-blue-900">Scheppendorf</span>
+							</div>
+							<!-- Mobile menu button (now right of logo on mobile) -->
+							<button id="menuBtn" class="md:hidden flex items-center px-3 py-2 border rounded text-blue-700 border-blue-700 focus:outline-none ml-2" aria-label="Open menu">
+								<svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+							</button>
+						</div>
+						<nav class="hidden md:flex gap-8 text-gray-700 font-medium">
+					<a href="#project" class="hover:text-blue-700 transition">Project</a>
+					<a href="#contact" class="hover:text-blue-700 transition">Contact</a>
+				</nav>
+					<div id="mobileMenu" class="fixed top-0 left-0 w-full h-full bg-white/95 z-50 flex-col items-center justify-center gap-8 text-xl font-medium text-blue-900 hidden">
+				  <button id="closeMenu" class="absolute top-6 right-6 text-3xl">&times;</button>
+				  <a href="#project" class="block py-4 hover:text-blue-700 transition">Project</a>
+				  <a href="#contact" class="block py-4 hover:text-blue-700 transition">Contact</a>
+				</div>
+			</header>
+
+			<!-- Hero Section / Mockup Hinweis -->
+			<section class="flex flex-col justify-center items-center min-h-screen pt-28 sm:pt-32 pb-10 px-2 sm:px-4 text-center animate-fadein">
+				<h1 class="text-3xl xs:text-4xl md:text-6xl font-extrabold mb-6 text-blue-900 drop-shadow-xl leading-tight tracking-tight">Scheppendorf <span class="text-blue-400">– IT Mockup</span></h1>
+				<p class="text-sm xs:text-base md:text-lg mb-2 max-w-md sm:max-w-xl text-gray-600 italic">This is a mockup page for a private IT practice project.</p>
+				<p class="text-base xs:text-lg md:text-xl mb-8 max-w-lg sm:max-w-2xl text-gray-700 animate-fadein delay-200">
+					Purpose: Simulating and practicing an on-premises virtual network with cloud integration.<br/>
+					Right now this domain is for testing and learning only.
+				</p>
+				<a
+					href="https://github.com/hatmotu/virtual-enterprise-it"
+					target="_blank"
+					class="inline-flex items-center gap-2 bg-blue-700/90 text-white font-semibold px-6 sm:px-8 py-3 rounded-xl shadow-xl hover:bg-blue-800 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-blue-400 animate-fadein delay-300 backdrop-blur-md border border-white/20"
+					style="box-shadow: 0 4px 24px 0 rgba(30,64,175,0.16);"
+				>
+					<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+					View GitHub Project
+				</a>
+			</section>
+
+			<!-- Projekt Section -->
+			<section id="project" class="max-w-3xl mx-auto py-12 sm:py-16 px-2 sm:px-4 animate-fadein delay-400">
+				<div class="bg-white/60 backdrop-blur-lg rounded-2xl shadow-xl border border-blue-100/40 p-6 sm:p-10 mb-6">
+				<h2 class="font-bold text-2xl mb-4 text-blue-900 flex items-center gap-2">
+					<span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-gradient-to-br from-blue-500 to-blue-700 shadow">
+						<svg class="w-5 h-5 text-white section-vibrate" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+							<rect x="6" y="3" width="12" height="18" rx="2" stroke="currentColor" stroke-width="2" fill="none"/>
+							<path d="M9 7h6M9 11h6M9 15h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+						</svg>
+					</span>
+					Project Description
+				</h2>
+				  <p class="text-gray-700 mb-4">
+					  This project simulates a small company IT environment with an on-premises network in a virtual environment and cloud integration. The goal is to practice typical IT processes, network management, and cloud integration.
+				  </p>
+				  <ul class="list-disc list-inside text-gray-600 mb-4 pl-4">
+					  <li>Virtual network (on-premises)</li>
+					  <li>Active Directory & user management</li>
+					  <li>Office365 integration & synchronization</li>
+					  <li>Test environment for IT administration</li>
+				  </ul>
+				<a
+					href="https://github.com/hatmotu/virtual-enterprise-it"
+					target="_blank"
+					class="inline-flex items-center gap-2 bg-blue-700/90 text-white font-semibold px-6 sm:px-8 py-3 rounded-xl shadow-xl hover:bg-blue-800 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-blue-400 animate-fadein delay-500 backdrop-blur-md border border-white/20"
+					style="box-shadow: 0 4px 24px 0 rgba(30,64,175,0.16);"
+				>
+					<svg class="w-5 h-5 logo-animate" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+					View on GitHub
+				</a>
+				</div>
+			</section>
+
+			<!-- contact Section -->
+			<section id="contact" class="max-w-2xl mx-auto py-12 sm:py-16 px-2 sm:px-4 animate-fadein delay-500">
+					<div class="bg-white/60 backdrop-blur-lg rounded-2xl shadow-xl border border-blue-100/40 p-6 sm:p-10">
+						<h2 class="text-2xl font-bold mb-4 text-blue-900 flex items-center gap-2">
+							<span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-gradient-to-br from-blue-500 to-blue-700 shadow">
+								<svg class="w-5 h-5 text-white section-vibrate" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+									<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" stroke="currentColor" stroke-width="2" fill="none"/>
+								</svg>
+							</span>
+							Contact
+						</h2>
+						<p class="mb-6 text-gray-700">Questions or ideas about the project? Feel free to contact me via email:</p>
+						<a href="mailto:contact@scheppendorf.de" class="inline-flex items-center gap-2 bg-blue-700/90 text-white font-semibold px-4 sm:px-6 py-2 rounded-lg shadow hover:bg-blue-800 transition border border-white/20">
+							<svg class="w-5 h-5 logo-animate" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 12H8m8 0l-4-4m4 4l-4 4"/></svg>
+							contact@scheppendorf.de
+						</a>
+					</div>
+			</section>
+
+		<!-- Footer -->
+			<footer class="w-full py-4 sm:py-6 text-center text-gray-500 text-sm bg-white/60 backdrop-blur-md mt-8 animate-fadein delay-700 border-t border-blue-100/40">
+				&copy; {new Date().getFullYear()} Scheppendorf (Mockup). Non-commercial. For practice purposes only.
+			</footer>
+
+		<script>
+			// Mobile menu toggle
+			if (typeof window !== 'undefined') {
+				window.addEventListener('DOMContentLoaded', () => {
+					const menuBtn = document.getElementById('menuBtn');
+					const mobileMenu = document.getElementById('mobileMenu');
+					const closeMenu = document.getElementById('closeMenu');
+					if (menuBtn && mobileMenu && closeMenu) {
+						menuBtn.onclick = () => mobileMenu.classList.remove('hidden');
+						closeMenu.onclick = () => mobileMenu.classList.add('hidden');
+						// Close on link click
+						mobileMenu.querySelectorAll('a').forEach(link => {
+							link.onclick = () => mobileMenu.classList.add('hidden');
+						});
+					}
+				});
+			}
+			// Header logo cloud moves right to left and back on mouseover
+(function() {
+  const logo = document.getElementById('headerLogo');
+  const cloud = logo ? logo.querySelector('#headerLogoCloud') : null;
+  let animId: number | null = null;
+  let t = 0;
+  function animateCloud() {
+    if (!cloud) return;
+    t += 0.01; // slow oscillation
+    // Oscillate x from -12 to +12
+    const x = Math.sin(t) * 12;
+    cloud.setAttribute('transform', `translate(${x},0)`);
+    animId = requestAnimationFrame(animateCloud);
+  }
+  if (logo && cloud) {
+    logo.addEventListener('mouseenter', function() {
+      if (!animId) animateCloud();
+    });
+    logo.addEventListener('mouseleave', function() {
+      if (animId) cancelAnimationFrame(animId);
+      animId = null;
+      t = 0;
+      cloud.setAttribute('transform', 'translate(0,0)');
+    });
+  }
+})();
+// Vibrate project/contact icons on mouseover
+(function() {
+  document.querySelectorAll('.section-vibrate').forEach(function(icon) {
+    icon.addEventListener('mouseenter', function() {
+      icon.classList.add('logo-vibrate');
+    });
+    icon.addEventListener('mouseleave', function() {
+      icon.classList.remove('logo-vibrate');
+    });
+  });
+})();
+		</script>
+		<style>
+			html {
+				scroll-padding-top: 90px;
+			}
+			@media (max-width: 640px) {
+				header {
+					flex-direction: row;
+					align-items: center;
+					gap: 0;
+				}
+				header > .flex.w-full {
+					flex-direction: row;
+					align-items: center;
+					width: 100%;
+					justify-content: space-between;
+				}
+				header > nav {
+					width: 100%;
+					justify-content: flex-start;
+				}
+				h1 {
+					font-size: 2rem;
+				}
+				section {
+					padding-left: 0.5rem;
+					padding-right: 0.5rem;
+				}
+			}
+			@keyframes fadein {
+				from { opacity: 0; transform: translateY(30px); }
+				to { opacity: 1; transform: none; }
+			}
+			.animate-fadein {
+				animation: fadein 1.2s cubic-bezier(.4,0,.2,1) both;
+			}
+			.animate-fadein.delay-200 {
+				animation-delay: 0.2s;
+			}
+			.animate-fadein.delay-300 {
+				animation-delay: 0.3s;
+			}
+			.animate-fadein.delay-400 {
+				animation-delay: 0.4s;
+			}
+			.animate-fadein.delay-500 {
+				animation-delay: 0.5s;
+			}
+			.animate-fadein.delay-700 {
+				animation-delay: 0.7s;
+			}
+.logo-animate {
+  transition: transform 0.18s cubic-bezier(.4,0,.2,1);
+}
+.logo-vibrate {
+  animation: logoVibrate 0.35s linear infinite;
+}
+@keyframes logoVibrate {
+  0% { transform: translateY(0) translateX(0); }
+  10% { transform: translateY(-1px) translateX(-1px); }
+  20% { transform: translateY(1px) translateX(1px); }
+  30% { transform: translateY(-1px) translateX(1px); }
+  40% { transform: translateY(1px) translateX(-1px); }
+  50% { transform: translateY(-1px) translateX(-1px); }
+  60% { transform: translateY(1px) translateX(1px); }
+  70% { transform: translateY(-1px) translateX(1px); }
+  80% { transform: translateY(1px) translateX(-1px); }
+  90% { transform: translateY(-1px) translateX(-1px); }
+  100% { transform: translateY(0) translateX(0); }
+}
+		</style>
+	</body>
+</html>
